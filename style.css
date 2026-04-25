@@ -1,0 +1,194 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #dff085;
+  --secondary-color: #071112;
+  --highlight-color: #4f7b29;
+  --soft-color: #ffffff1c;
+  --spacing: 20px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+h1 {
+  text-align: center;
+  padding: var(--spacing);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h2 {
+  text-align: center;
+  padding: var(--spacing) 0;
+  letter-spacing: 4px;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: var(--highlight-color);
+}
+
+/* HEADER */
+
+header {
+  padding: var(--spacing);
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing);
+}
+
+nav img {
+  height: 200px;
+  width: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+header ul {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+/* QUIÉN SOY */
+
+#quien-soy {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 30px;
+  text-align: justify;
+}
+
+/* PORTAFOLIO */
+#portafolio {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+#portafolio {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+#portafolio h2 {
+  grid-column: 1 / -1;
+}
+
+.proyecto {
+  background-color: var(--soft-color);
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.proyecto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.proyecto h3 {
+  margin: 15px 0 10px;
+}
+
+.proyecto p {
+  text-align: justify;
+}
+
+/* CONTACTO */
+
+#contacto {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 30px 40px;
+}
+
+form {
+  background-color: var(--soft-color);
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.campo label {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.campo textarea {
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--highlight-color);
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  letter-spacing: 2.5px;
+}
